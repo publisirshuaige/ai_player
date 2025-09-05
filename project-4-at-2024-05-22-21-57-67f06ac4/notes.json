@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "famer"
+    },
+    {
+      "id": 1,
+      "name": "kongdi"
+    },
+    {
+      "id": 2,
+      "name": "yibozhong"
+    },
+    {
+      "id": 3,
+      "name": "yichengshu"
+    },
+    {
+      "id": 4,
+      "name": "yisashui"
+    }
+  ],
+  "info": {
+    "year": 2024,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

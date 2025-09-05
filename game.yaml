@@ -1,0 +1,10 @@
+path: G:\python_workspace\ai_player\project-4-at-2024-05-22-21-57-67f06ac4 #数据路径
+train: images # 文件下训练集
+val: images # 文件下验证集
+
+names:
+  0: famer
+  1: kongdi
+  2: yibozhong
+  3: yichengshu
+  4: yisashui
